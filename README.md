@@ -1,4 +1,4 @@
-# RankHub — Universal Ranking & Priority Leaderboard Platform
+# RankHub: Universal Ranking & Priority Leaderboard Platform
 
 <p>
   <strong>English</strong> · <a href="./README.id.md">Bahasa Indonesia</a>
@@ -80,7 +80,7 @@ The `/api/boards/[slug]/ranks` endpoint enables CORS (`*`) and supports the foll
 | `format` | `standard` | Set `format=queue` for compact SubSecond bot queue payloads |
 | `status` | `VERIFIED` | Filter entries (`VERIFIED`, `PENDING`, or `ALL`) |
 | `limit` | *All* | Cap returned top entries (e.g., `limit=10`) |
-| `secret` | — | Admin secret (or `x-api-key` header) to unmask raw identifiers |
+| `secret` | `-` | Admin secret (or `x-api-key` header) to unmask raw identifiers |
 
 ### Example Request
 ```bash

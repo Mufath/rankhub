@@ -1,4 +1,4 @@
-# RankHub — Platform Papan Peringkat & Lelang Prioritas Universal
+# RankHub: Platform Papan Peringkat & Lelang Prioritas Universal
 
 <p>
   <a href="./README.md">English</a> · <strong>Bahasa Indonesia</strong>
@@ -38,7 +38,7 @@ Platform ini dapat digunakan untuk berbagai skenario:
 | `format` | `standard` | Setel `format=queue` untuk format array ringkas bot SubSecond |
 | `status` | `VERIFIED` | Filter status (`VERIFIED`, `PENDING`, atau `ALL`) |
 | `limit` | *Semua* | Batas jumlah entri teratas (mis. `limit=10`) |
-| `secret` | — | Admin secret (atau header `x-api-key`) untuk mendapatkan identitas asli tanpa sensor |
+| `secret` | `-` | Admin secret (atau header `x-api-key`) untuk mendapatkan identitas asli tanpa sensor |
 
 ```bash
 curl -X GET "https://rankhub-alpha.vercel.app/api/boards/lelang-subsecond-w10/ranks?format=queue" \
